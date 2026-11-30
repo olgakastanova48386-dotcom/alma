@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T23:15:05.099Z",
+  "updatedAt": "2026-11-30T04:20:51.751Z",
   "events": {
     "fin-zaliv-house-party": {
       "source": "https://sevcableport.ru/afisha/finskij-zaliv-under-haus-pati/",
-      "ok": false,
-      "error": "terminated"
+      "image": "https://where.ru/upload/sprint.editor/e68/vhl7rsbbl3bl8bmqaa7hl6at856f9hq4.jpeg",
+      "ok": true
     },
     "koi-asia-festival": {
       "source": "https://sevcableport.ru/afisha/koi-aziya-festival/",
