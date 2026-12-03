@@ -1765,7 +1765,7 @@ export const places: Place[] = [
     budget: "300–1500 ₽",
     company: ["Один", "Пара", "Друзья", "Семья"],
     duration: "1–2 часа",
-    image: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Kamchatka_boiler_room.jpg",
+    image: "/place-images/places-84.jpg",
     lat: 59.9554,
     lng: 30.303,
     description: "Место для самостоятельного знакомства с Петербургом и готовых маршрутов ALMA.",
