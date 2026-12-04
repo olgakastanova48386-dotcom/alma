@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:38:44.818Z",
+  "updatedAt": "2026-12-04T13:49:58.182Z",
   "events": {
     "fin-zaliv-house-party": {
       "source": "https://sevcableport.ru/afisha/finskij-zaliv-under-haus-pati/",
@@ -44,7 +44,7 @@
     "through-universes": {
       "source": "https://brusnitsyn.spb.ru/art-center",
       "ok": false,
-      "error": "event image not found"
+      "error": "image too small"
     },
     "yarkiy-fovizm": {
       "source": "https://brusnitsyn.spb.ru/",
